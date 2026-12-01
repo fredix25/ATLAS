@@ -15,3 +15,4 @@ android/app/src/main/assets/capacitor.config.json
 # Signing keys
 *.jks
 *.keystore
+android/
