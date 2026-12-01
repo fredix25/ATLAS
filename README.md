@@ -6,7 +6,7 @@ An interactive geography platform to explore the world, discover countries, and 
 
 
 
-🚀 \*\*\[Visit ATLAS Live](https://fredix25.github.io/ATLAS/)\*\*
+🚀 \*\*\[Visit ATLAS Live](https://fredix25.github.io/ATLAS/))\*\*
 
 
 
