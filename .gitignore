@@ -1,0 +1,17 @@
+node_modules/
+dist/
+
+# Android generated files
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+
+# Capacitor generated web assets
+android/app/src/main/assets/public/
+android/app/src/main/assets/capacitor.config.json
+
+# Signing keys
+*.jks
+*.keystore
